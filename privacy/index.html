@@ -39,8 +39,9 @@
         <ul>
           <li>There are no accounts. Your progress and settings are stored only on your device, and we never receive them.</li>
           <li>The Game shows ads from Google AdMob. Google's ads software uses device identifiers and similar data to show and measure ads, and to personalize them only when you allow it.</li>
+          <li>We use Google Analytics for Firebase to see how the Game is played, so we can improve it. It is never used for ads or tracking.</li>
           <li>On iPhone, Game Center is optional and run by Apple.</li>
-          <li>We don't sell your personal information, and we don't run our own analytics or tracking.</li>
+          <li>We don't sell your personal information.</li>
         </ul>
       </div>
 
@@ -49,7 +50,8 @@
         <ol>
           <li><a href="#device">Data stored on your device</a></li>
           <li><a href="#ads">Advertising (Google AdMob)</a></li>
-          <li><a href="#choices">Your ad choices</a></li>
+          <li><a href="#analytics">Game analytics (Google Analytics for Firebase)</a></li>
+          <li><a href="#choices">Your ad and analytics choices</a></li>
           <li><a href="#apple">Apple Game Center</a></li>
           <li><a href="#contact-data">When you contact us</a></li>
           <li><a href="#not-collected">What we don't collect</a></li>
@@ -68,9 +70,10 @@
         <li>Journey progress and stars, Daily Docking results and streak, and your Endless Rush best score</li>
         <li>your hint balance</li>
         <li>settings such as sound and haptics</li>
-        <li>your ad consent choices, saved by Google's consent tool</li>
+        <li>your ad and analytics consent choices, saved by Google's consent tool</li>
+        <li>identifiers created by Google Analytics for Firebase for this installation (see <a href="#analytics">section 3</a>)</li>
       </ul>
-      <p>This data is not sent to us. Your ad consent choices are sent with ad requests so that Google can respect them. Everything is deleted when you delete the Game. It may be included in your device backups (for example iCloud or Google backup), which are controlled by your device settings and by Apple or Google.</p>
+      <p>Your progress and settings are not sent to us. Your consent choices are sent with ad and analytics requests so that Google can respect them. Everything is deleted when you delete the Game. It may be included in your device backups (for example iCloud or Google backup), which are controlled by your device settings and by Apple or Google.</p>
 
       <h2 id="ads">2. Advertising (Google AdMob)</h2>
       <p>The Game is free and supported by ads, including banner, full-screen and optional rewarded video ads. Ads are provided by <strong>Google AdMob</strong>, a service of Google LLC (Google Ireland Limited for users in the EEA, UK and Switzerland). To request, show and measure ads, the Google Mobile Ads SDK built into the Game automatically collects and sends the following data to Google:</p>
@@ -116,58 +119,90 @@
       <p>Google's User Messaging Platform, which shows the consent message described below, also uses your approximate location (from your IP address) to decide which message applies to you.</p>
       <p>Ads are never shown while you are playing a board, and they are limited to content rated for general audiences. Google AdMob is currently our only ad provider. If we add other ad networks, we will list them here.</p>
 
-      <h2 id="choices">3. Your ad choices</h2>
+      <h2 id="analytics">3. Game analytics (Google Analytics for Firebase)</h2>
+      <p>To understand how the Game is played and to improve it, the Game uses <strong>Google Analytics for Firebase</strong>, a service of Google LLC (Google Ireland Limited for users in the EEA, UK and Switzerland). It records gameplay events such as the modes you choose, the levels you start and clear, stars earned, time spent on a level, hints used, and your Endless Rush scores and revives. Firebase also records standard app events such as first launch, sessions, screen views and app updates.</p>
+      <div class="table-scroll">
+        <table>
+          <thead>
+            <tr><th scope="col">Data</th><th scope="col">Examples</th></tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Identifiers</td>
+              <td>An app instance ID and a Firebase installation ID created for this installation of the Game, and on iPhone the identifier for vendor (IDFV). We don't set a user ID. Firebase does not collect the IDFA or the Android advertising ID.</td>
+            </tr>
+            <tr>
+              <td>Approximate location</td>
+              <td>Your country or region, estimated from your IP address. Firebase does not use GPS or location services.</td>
+            </tr>
+            <tr>
+              <td>App interactions</td>
+              <td>The gameplay events above, sessions, screen views and time spent in the Game</td>
+            </tr>
+            <tr>
+              <td>Device information</td>
+              <td>Device model, operating system version, app version and language</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p>We see this data only in aggregated reports. We use it only to measure and improve the Game, never for advertising, ad personalization or tracking you across other companies' apps or websites. We set Firebase's advertising consent signals (ad storage, ad user data and ad personalization) to denied. If we link AdMob to Firebase, Google also reports ad impressions, clicks, rewards and estimated ad earnings to our analytics, so we can see how ads perform.</p>
+      <p>Analytics stays off until the consent step at launch is complete. In the EEA, the UK and Switzerland, analytics follows your choice in Google's consent message, and you can change it at any time with the <strong>Privacy Options</strong> button in the Game's Settings. If you don't allow it, Firebase receives only limited signals without identifiers and does not store an app instance ID on your device. In US states where the Game shows a consent message, analytics is limited in the same way. Elsewhere, analytics is on.</p>
+      <p>Google processes this data under the Google policies listed in <a href="#ads">section 2</a>.</p>
+
+      <h2 id="choices">4. Your ad and analytics choices</h2>
       <h3>Personalized ads and tracking on iPhone</h3>
       <p>The Game asks for permission through Apple's App Tracking Transparency prompt before the advertising identifier (IDFA) can be used. If you choose <em>Ask App Not to Track</em>, the IDFA is not shared. You can change this at any time in <strong>Settings &rsaquo; Privacy &amp; Security &rsaquo; Tracking</strong>.</p>
       <h3>Advertising ID on Android</h3>
       <p>You can reset or delete your advertising ID in <strong>Settings &rsaquo; Privacy &rsaquo; Ads</strong> (on some devices, <strong>Settings &rsaquo; Google &rsaquo; Ads</strong>). Once it is deleted, apps can no longer use it for ads.</p>
       <h3>Consent in the EEA, UK, Switzerland and some US states</h3>
-      <p>Where the law requires it, the Game shows a consent message from Google's User Messaging Platform before ads that use personal data are requested. You can review or change your choices at any time with the <strong>Privacy Options</strong> button in the Game's Settings, which appears where consent applies.</p>
+      <p>Where the law requires it, the Game shows a consent message from Google's User Messaging Platform before ads that use personal data are requested. In the EEA, the UK and Switzerland, the same message also covers analytics. You can review or change your choices at any time with the <strong>Privacy Options</strong> button in the Game's Settings, which appears where consent applies.</p>
       <p>If you decline personalized ads, you will still see ads. They may still use limited data, such as your IP address and app identifiers, for frequency capping, fraud prevention and aggregated reporting. You can also manage how Google personalizes ads at <a href="https://myadcenter.google.com/" rel="noopener">My Ad Center</a>.</p>
 
-      <h2 id="apple">4. Apple Game Center (iPhone)</h2>
+      <h2 id="apple">5. Apple Game Center (iPhone)</h2>
       <p>Game Center is optional. If you are signed in, the Game sends your Endless Rush best score, total Journey stars and unlocked achievements to Apple's Game Center so they appear on leaderboards. Apple handles this data under the <a href="https://www.apple.com/legal/privacy/" rel="noopener">Apple Privacy Policy</a>. We do not receive your Apple Account details.</p>
 
-      <h2 id="contact-data">5. When you contact us</h2>
+      <h2 id="contact-data">6. When you contact us</h2>
       <p>If you email us, we receive your email address, your message and anything you attach, such as screenshots. We use this only to answer you and to fix the problem you report.</p>
 
-      <h2 id="not-collected">6. What we don't collect</h2>
-      <p>We do not operate servers that receive data from the Game. We do not collect your name, contacts, photos, precise location, microphone or camera data, and we don't use any analytics or tracking tools of our own. The Game does not include in-app purchases.</p>
+      <h2 id="not-collected">7. What we don't collect</h2>
+      <p>We do not operate servers that receive data from the Game. We do not collect your name, contacts, photos, precise location, microphone or camera data. The only analytics tool in the Game is Google Analytics for Firebase, described in <a href="#analytics">section 3</a>. The Game does not include in-app purchases.</p>
 
-      <h2 id="website">7. This website</h2>
+      <h2 id="website">8. This website</h2>
       <p>This website does not use cookies, analytics or third-party scripts or fonts. It is hosted on Cloudflare Pages, and Cloudflare may log technical information such as your IP address to deliver the site and keep it secure. See the <a href="https://www.cloudflare.com/privacypolicy/" rel="noopener">Cloudflare Privacy Policy</a>.</p>
 
-      <h2 id="children">8. Children</h2>
-      <p>The Game is made for a general audience and is not directed at children under 13. We do not ask for anyone's age, and we do not knowingly collect personal information from children under 13 (or the minimum age required in your country). If you are a parent or guardian and believe your child has sent us personal information, for example by email, contact us and we will delete it. You can also turn off tracking or delete the device's advertising ID as described in <a href="#choices">Your ad choices</a>.</p>
+      <h2 id="children">9. Children</h2>
+      <p>The Game is made for a general audience and is not directed at children under 13. We do not ask for anyone's age, and we do not knowingly collect personal information from children under 13 (or the minimum age required in your country). If you are a parent or guardian and believe your child has sent us personal information, for example by email, contact us and we will delete it. You can also turn off tracking or delete the device's advertising ID as described in <a href="#choices">Your ad and analytics choices</a>.</p>
 
-      <h2 id="retention">9. Retention and deletion</h2>
+      <h2 id="retention">10. Retention and deletion</h2>
       <ul>
         <li><strong>Game data</strong> stays on your device until you delete the Game.</li>
         <li><strong>Emails</strong> are kept until your question is resolved and for a reasonable time afterward in case you follow up. Ask us any time to delete them sooner.</li>
         <li><strong>Ad data</strong> is kept by Google according to its own retention policies. You can delete or reset your advertising ID as described above, and use Google's tools to manage your data.</li>
+        <li><strong>Analytics data</strong> is kept in Google Analytics for up to 14 months and then deleted. Aggregated reports that don't identify you may be kept longer. Deleting the Game removes its app instance ID from your device, and a new one is created if you install the Game again.</li>
         <li><strong>Game Center data</strong> is managed by Apple. You can request a copy or deletion at <a href="https://privacy.apple.com/" rel="noopener">privacy.apple.com</a>.</li>
       </ul>
-      <p>Because we hold no game data about you on our side, there is no account to delete. If you ask us to delete your data, we will delete any emails from you and help you reach Google or Apple for the data they hold.</p>
+      <p>We hold no game data about you on our side, and there is no account to delete. Analytics data is not linked to your name, email or any user ID, so we usually cannot tell which records are yours. If you ask us to delete your data, we will delete any emails from you and help you reach Google or Apple for the data they hold.</p>
 
-      <h2 id="rights">10. Your privacy rights</h2>
+      <h2 id="rights">11. Your privacy rights</h2>
       <h3>EEA, UK and Switzerland (GDPR)</h3>
       <p>You have the right to access, correct, delete or export your personal data, to object to or restrict its processing, and to withdraw consent at any time without affecting earlier processing. You may also complain to your local data protection authority. Our legal bases are:</p>
       <ul>
-        <li><strong>Consent</strong> for personalized ads and for storing or reading information on your device for advertising</li>
+        <li><strong>Consent</strong> for personalized ads, for analytics, and for storing or reading information on your device for these purposes</li>
         <li><strong>Legitimate interests</strong> for non-personalized ads, fraud prevention and keeping the Game free</li>
         <li><strong>Your request</strong> when we answer your emails</li>
       </ul>
       <h3>United States (California and other states)</h3>
-      <p>In the last 12 months, the ads in the Game have involved these categories of personal information: identifiers (advertising ID, IP address), internet or electronic network activity (ad interactions), and approximate geolocation. They are disclosed to Google for the advertising purposes described above.</p>
+      <p>The ads and analytics in the Game involve these categories of personal information: identifiers (advertising ID, app instance ID, IP address), internet or electronic network activity (ad interactions and gameplay events), and approximate geolocation. They are disclosed to Google, which provides analytics to us as a service provider and the ads described above.</p>
       <p>We do not sell personal information for money. Using advertising identifiers to personalize ads may count as "sharing" for cross-context behavioral advertising or as "targeted advertising" under some state laws. You can opt out with the <strong>Privacy Options</strong> button in the Game's Settings, by choosing <em>Ask App Not to Track</em> on iPhone, or by deleting your advertising ID on Android. We do not knowingly sell or share personal information of consumers under 16.</p>
       <p>Depending on where you live, you may have the right to know, access, correct and delete personal information, to opt out of sale, sharing or targeted advertising, and not to be treated differently for using these rights. You can use an authorized agent. If we decline a request, you can appeal by replying to our answer.</p>
       <h3>How to make a request</h3>
       <p>Email us at <a href="mailto:hugetree29@gmail.com">hugetree29@gmail.com</a>. We will answer within the time the law requires, usually within 30 days. Because we don't hold game data about you, most requests about ad data are handled fastest through the device settings and Google tools above.</p>
 
-      <h2 id="transfers">11. International transfers and security</h2>
-      <p>Google and Apple may process data in the United States and other countries. They use safeguards such as the European Commission's Standard Contractual Clauses, as described in their privacy policies. Data sent by the ads SDK travels over encrypted connections. No method of transmission or storage is completely secure, but we keep the data we handle to a minimum.</p>
+      <h2 id="transfers">12. International transfers and security</h2>
+      <p>Google and Apple may process data in the United States and other countries. They use safeguards such as the European Commission's Standard Contractual Clauses, as described in their privacy policies. Data sent by the ads and analytics SDKs travels over encrypted connections. No method of transmission or storage is completely secure, but we keep the data we handle to a minimum.</p>
 
-      <h2 id="changes">12. Changes and contact</h2>
+      <h2 id="changes">13. Changes and contact</h2>
       <p>If this policy changes, we will post the new version on this page and update the date above. If the change is significant, we will also mention it in the Game's update notes.</p>
       <p>Questions or requests about privacy:</p>
       <p><strong>HugeTree</strong><br>
