@@ -85,7 +85,7 @@ h1, h2, h3 { font-family: var(--display); font-weight: 800; letter-spacing: 0.03
 .badge span { display: flex; flex-direction: column; line-height: 1.15; }
 .badge small { color: var(--dim); font-size: 12px; letter-spacing: 0.04em; }
 .badge strong { font: 700 19px/1.1 var(--display); letter-spacing: 0.03em; }
-a.badge:hover { border-color: var(--accent); box-shadow: 0 0 18px rgba(25, 242, 255, 0.35); }
+a.badge:hover, a.badge:focus-visible { border-color: var(--accent); box-shadow: 0 0 18px rgba(25, 242, 255, 0.35); }
 .badge.is-soon { opacity: 0.75; }
 .note { color: var(--dim); font-size: 14px; }
 
