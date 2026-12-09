@@ -80,12 +80,9 @@ h1, h2, h3 { font-family: var(--display); font-weight: 800; letter-spacing: 0.03
 .lead { font-size: 19px; color: var(--text); max-width: 34em; }
 
 .badges { display: flex; gap: 12px; flex-wrap: wrap; margin: 28px 0 10px; }
-.badge { display: inline-flex; align-items: center; gap: 12px; min-width: 190px; padding: 10px 18px; border-radius: 14px; border: 1.5px solid var(--line); background: var(--card); color: var(--text); text-decoration: none; }
-.badge svg { width: 26px; height: 26px; flex: none; }
-.badge span { display: flex; flex-direction: column; line-height: 1.15; }
-.badge small { color: var(--dim); font-size: 12px; letter-spacing: 0.04em; }
-.badge strong { font: 700 19px/1.1 var(--display); letter-spacing: 0.03em; }
-a.badge:hover, a.badge:focus-visible { border-color: var(--accent); box-shadow: 0 0 18px rgba(25, 242, 255, 0.35); }
+.badge { display: inline-flex; border-radius: 8px; }
+.badge img { display: block; height: 48px; width: auto; }
+a.badge:hover, a.badge:focus-visible { box-shadow: 0 0 18px rgba(25, 242, 255, 0.35); }
 .badge.is-soon { opacity: 0.75; }
 .note { color: var(--dim); font-size: 14px; }
 
@@ -214,7 +211,6 @@ tr:last-child td { border-bottom: 0; }
   .site-header { position: static; }
   .site-header .wrap { padding-top: 6px; padding-bottom: 6px; }
   .hero { padding-top: 28px; }
-  .badge { flex: 1 1 100%; }
   .mode { flex-direction: column; }
   .mode figure { width: 72%; }
   .features { grid-template-columns: 1fr; }
